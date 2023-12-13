@@ -1,0 +1,3 @@
+Hé lộ giá bán Samsung Galaxy S21 Series tại Việt Nam, từ 23,49 triệu đồng
+Tuy Samsung Galaxy S21 Series chưa ra mắt nhưng nhiều hệ thống di động lớn ở thị trường Việt Nam đã bắt đầu nhận đặt cọc và hé lộ giá dự kiến của Galaxy S thế hệ mới.
+[https://trangcongnghe.vn/cong-nghe/169276-he-lo-gia-ban-samsung-galaxy-s21-series-tai-viet-nam-tu-2349-trieu-dong.html](https://trangcongnghe.vn/cong-nghe/169276-he-lo-gia-ban-samsung-galaxy-s21-series-tai-viet-nam-tu-2349-trieu-dong.html)
