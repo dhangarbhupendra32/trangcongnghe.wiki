@@ -1,0 +1,3 @@
+Theo báo cáo mới từ Counterpoint Research, điện thoại dòng Galaxy A của Samsung chiếm phần lớn doanh số bán điện thoại thông minh của hãng vào năm ngoái.
+Dòng Galaxy A chiếm gần 2/3 số điện thoại thông minh Samsung được bán ra. Hơn nữa, dòng Galaxy A cũng đạt được thành công lớn trên toàn cầu ở nhiều quốc gia khác nhau từ Bắc Mỹ, Tây và Đông Âu, thậm chí trên cả khu vực LATAM (Mỹ Latinh) và MEA (Trung Đông Phi). Sắp tới, Samsung sẽ tung thêm 2 mẫu Galaxy A vào ngày 17/3.
+[https://trangcongnghe.vn/cong-nghe/tin-ict/243619-dong-san-pham-galaxy-a-chiem-phan-lon-doanh-so-ban-hang-nam-2021.html](https://trangcongnghe.vn/cong-nghe/tin-ict/243619-dong-san-pham-galaxy-a-chiem-phan-lon-doanh-so-ban-hang-nam-2021.html)
