@@ -1,0 +1,2 @@
+Theo báo cáo mới nhất được đưa ra, dòng Galaxy S21 của Samsung đang bán chạy hơn xấp xỉ 30% so với người tiền nhiệm, Galaxy S20 tại Hàn Quốc, quê nhà của hãng smartphone. Tin tức này đã được Samsung tiết lộ trong một thông cáo báo chí chính thức và dựa trên dữ liệu từ tuần bán hàng đầu tiên kể từ ngày 29 tháng 1 đến ngày 8 tháng 2.
+[https://trangcongnghe.vn/cong-nghe/171222-nguoi-han-thich-samsung-galaxy-s21-hon-galaxy-s20.html](https://trangcongnghe.vn/cong-nghe/171222-nguoi-han-thich-samsung-galaxy-s21-hon-galaxy-s20.html)
