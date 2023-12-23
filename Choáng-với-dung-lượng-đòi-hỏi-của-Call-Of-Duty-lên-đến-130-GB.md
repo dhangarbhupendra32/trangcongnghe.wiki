@@ -1,0 +1,3 @@
+ Đây là dung lượng cần thiết để cài đặt cả hai bản Call of Duty Infinite Warfare và Modern Warfare cùng lúc.
+Ngày nay chuyện các tựa game chiến đến hàng chục Gigabyte dung lượng trong ổ cứng đã trở thành chuyện hết sức phổ biến, nhưng với combo Call of Duty: Infinite Warfare và Call of Duty: Modern Warfare Remastered, Activision đã nâng yêu cầu về ổ cứng lên một tầm cao mới bằng con số kỷ lục: 130GB.
+[https://trangcongnghe.vn/the-gioi-games/25959-choang-voi-dung-luong-doi-hoi-cua-call-of-duty-len-den-130-gb.html](https://trangcongnghe.vn/the-gioi-games/25959-choang-voi-dung-luong-doi-hoi-cua-call-of-duty-len-den-130-gb.html)
