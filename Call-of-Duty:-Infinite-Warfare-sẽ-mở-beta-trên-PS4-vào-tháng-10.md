@@ -1,0 +1,3 @@
+Còn nhớ trước đó Activision cũng đã thông báo về việc Call of Duty: Infinite Warfare sẽ đặt chân lên PS4 Pro và hứa hẹn được nâng cấp với đồ họa “khủng” nhằm thỏa mãn trải nghiệm “đã tay thích mắt” của game thủ.
+Nay lời hứa ấy đã chính thức được đặt lịch hẹn. Phiên bản multiplayer beta phần mới nhất của Call of Duty: Infinite Warfare sẽ cập bến PlayStation 4 đầu tiên và được ấn định vào ngày 14/10/2016. Sau đó một tuần, vào ngày 21/10 sẽ đến lượt hệ máy Xbox chào đón “con cưng” của nhà phát hành Activision.
+[https://trangcongnghe.vn/the-gioi-games/23287-call-of-duty-infinite-warfare-se-mo-beta-tren-ps4-vao-thang-10.html](https://trangcongnghe.vn/the-gioi-games/23287-call-of-duty-infinite-warfare-se-mo-beta-tren-ps4-vao-thang-10.html)
