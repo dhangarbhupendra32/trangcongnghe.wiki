@@ -1,0 +1,2 @@
+Theo thông cáo báo chí ra mắt trò chơi của Activision hồi đầu tháng 8, Call of Duty phiên bản mới dành cho di động sẽ do Timi – một trong những studio hàng đầu của Tencent – phát triển và dự tính phát hành riêng cho thụ trường Trung Quốc “trong những tháng sắp tới”.
+[https://trangcongnghe.vn/the-gioi-games/game-mobile/154221-ro-ri-loat-anh-in-game-dep-mat-cua-call-of-duty-ban-mobile-do-tencent-san-xuat.html](https://trangcongnghe.vn/the-gioi-games/game-mobile/154221-ro-ri-loat-anh-in-game-dep-mat-cua-call-of-duty-ban-mobile-do-tencent-san-xuat.html)
